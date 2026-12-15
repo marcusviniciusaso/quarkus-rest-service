@@ -7,6 +7,9 @@ components:
       image: quay.io/marolive/java25-quarkus:1.0.0
       mountSources: true
       memoryLimit: 4Gi
+      memoryRequest: '2Gi'
+      cpuLimit: '2'
+      cpuRequest: '1'
       endpoints:
         - name: quarkus
           targetPort: 8080
